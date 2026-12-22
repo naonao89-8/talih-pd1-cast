@@ -1,0 +1,14 @@
+# Third-party binaries are NOT part of this repository.
+# They come from the official scrcpy release and are copied in by the user locally.
+*.exe
+*.dll
+*.zip
+*.7z
+*.rar
+scrcpy-server
+
+# Local / OS junk
+*.log
+Thumbs.db
+.DS_Store
+desktop.ini
